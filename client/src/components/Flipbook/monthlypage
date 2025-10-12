@@ -1,0 +1,24 @@
+import React from 'react';
+
+function MonthlyPage({ month, badgeName, teacherMessage, emoji, voiceUrl, parentNote }) {
+  return (
+    <div className="monthly-page" style={{ padding: '2rem', borderBottom: '1px solid #eee' }}>
+      <h2>{month}</h2>
+      <h3>Badge Earned: {badgeName}</h3>
+      <p><strong>Teacher’s Message:</strong> {teacherMessage}</p>
+      <p><strong>Emoji Response:</strong> <span style={{ fontSize: '2rem' }}>{emoji}</span></p>
+      {voiceUrl && (
+        <audio controls src={voiceUrl}>
+          Your browser does not support the audio element.
+        </audio>
+      )}
+      {parentNote && (
+        <blockquote style={{ marginTop: '1rem', fontStyle: 'italic' }}>
+          Parent Reflection: {parentNote}
+        </blockquote>
+      )}
+    </div>
+  );
+}
+
+export default MonthlyPage;
