@@ -1,0 +1,65 @@
+export interface MonthlyEntry {
+  month: string;
+  badgeName: string;
+  teacherMessage: string;
+  emoji: string;
+  voiceUrl?: string;
+  parentNote?: string;
+}
+
+export interface Spotlight {
+  studentName: string;
+  badgeTitle: string;
+  quote: string;
+  sparkle?: boolean;
+  voiceUrl?: string;
+}
+
+export interface ChildData {
+  childName: string;
+  superheroName: string;
+  favoriteShape: string;
+  favoriteColor: string;
+  monthlyEntries: MonthlyEntry[];
+  spotlight: Spotlight;
+  finalAffirmation: string;
+}
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ChildData",
+  "type": "object",
+  "required": ["childName", "superheroName", "favoriteShape", "favoriteColor", "monthlyEntries", "spotlight", "finalAffirmation"],
+  "properties": {
+    "childName": { "type": "string" },
+    "superheroName": { "type": "string" },
+    "favoriteShape": { "type": "string" },
+    "favoriteColor": { "type": "string" },
+    "monthlyEntries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["month", "badgeName", "teacherMessage", "emoji"],
+        "properties": {
+          "month": { "type": "string" },
+          "badgeName": { "type": "string" },
+          "teacherMessage": { "type": "string" },
+          "emoji": { "type": "string" },
+          "voiceUrl": { "type": "string" },
+          "parentNote": { "type": "string" }
+        }
+      }
+    },
+    "spotlight": {
+      "type": "object",
+      "required": ["studentName", "badgeTitle", "quote"],
+      "properties": {
+        "studentName": { "type": "string" },
+        "badgeTitle": { "type": "string" },
+        "quote": { "type": "string" },
+        "sparkle": { "type": "boolean" },
+        "voiceUrl": { "type": "string" }
+      }
+    },
+    "finalAffirmation": { "type": "string" }
+  }
+}
