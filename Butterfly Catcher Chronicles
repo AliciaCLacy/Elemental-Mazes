@@ -1,0 +1,40 @@
+🦋 ElementalGameSequences
+Fractal Wings: Butterfly Catcher Chronicles is a gamified emotional learning experience designed for classrooms and families. Students earn badges, send voice messages, and receive teacher affirmations—all woven into a magical storybook world that celebrates emotional growth.
+🌈 Features
+🎮 Classroom Experience
+Butterfly Catcher Narrative: Students explore emotional shapes and colors through interactive storytelling.
+
+Teacher Voting System: Weekly spotlight messages voted on by teachers, triggering animated classroom scenes.
+
+Emoji Response Tracker: Students respond to prompts with emojis that reflect their emotional state.
+
+🏡 Family Mode
+Badge Gallery: Parents view earned badges with dates and meanings.
+
+Voice Highlights: Playback of child’s thank-you messages and teacher replies.
+
+Memory Book Builder: Curate and export a printable or digital journal of emotional growth.
+
+Grandparent Mode: Larger text and narrated playback for accessibility.
+Wings of the Year Flipbook
+Monthly Timeline: Narrated pages with badges, messages, and emoji reflections.
+
+Butterfly of the Month: Emotional breakthroughs highlighted with sparkle animations.
+
+Final Page: “You are seen” affirmation with animated wings lifting into sky.
+Tech Stack
+React for interactive components
+
+Firebase Auth for secure parent login
+
+Web Speech API / Azure TTS for narration
+
+CSS animations for butterfly effects and prism glow
+
+GitHub Repositories Extension for browser-based editing
+git clone https://github.com/AliciaCLacy/ElementalGameSequences.git
+npm install
+npm start
+Contributing
+We welcome educators, designers, and developers to help expand the emotional learning universe. Feel free to open issues, suggest features, or submit pull requests.
+
