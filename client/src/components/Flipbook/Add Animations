@@ -1,0 +1,63 @@
+1. Wing Lift Animation (FinalPage)
+@keyframes liftWings {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+.final-page div {
+  animation: liftWings 3s ease-in-out infinite;
+}
+2. Sparkle Glow (ButterflyOfMonth)
+@keyframes sparkle {
+  0% { box-shadow: 0 0 10px #e0c3fc; }
+  50% { box-shadow: 0 0 30px #fdf6ff; }
+  100% { box-shadow: 0 0 10px #e0c3fc; }
+}
+
+.butterfly-month {
+  animation: sparkle 2s ease-in-out infinite;
+}
+3. Page Fade-In
+.fade-in {
+  animation: fadeIn 1s ease forwards;
+  opacity: 0;
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+🔗 Backend Integration (Firebase or Express)
+Option A: Firebase Firestore
+Store student data, badges, voice URLs, and reflections
+
+Use Firebase Auth for parent/teacher login
+
+Real-time updates for classroom voting
+import { getFirestore, doc, getDoc } from "firebase/firestore";
+
+const db = getFirestore();
+const docRef = doc(db, "students", "sol");
+const snapshot = await getDoc(docRef);
+const childData = snapshot.data();
+import { getFirestore, doc, getDoc } from "firebase/firestore";
+
+const db = getFirestore();
+const docRef = doc(db, "students", "sol");
+const snapshot = await getDoc(docRef);
+const childData = snapshot.data();
+
+Option B: Express + MongoDB
+Create REST API endpoints:
+
+GET /students/:id
+
+POST /badges
+
+PUT /reflections
+
+Use Axios in React to fetch data:
+import axios from 'axios';
+
+const { data } = await axios.get('/api/students/sol');
+setChildData(data);
