@@ -1,0 +1,39 @@
+FlipbookCover.jsx
+import React from 'react'; // Line 1
+
+function FlipbookCover({ childName, superheroName, favoriteShape, favoriteColor }) { // Line 2
+  return (
+    <div
+      className="flipbook-cover"
+      style={{
+        background: `linear-gradient(135deg, ${favoriteColor}, white)`,
+        padding: '2rem',
+        borderRadius: '20px',
+        boxShadow: '0 0 20px rgba(0,0,0,0.2)',
+        textAlign: 'center',
+        fontFamily: 'Quicksand, sans-serif',
+      }}
+    >
+      <h1 style={{ fontSize: '2.5rem', color: '#333' }}>
+        Wings of the Year: {childName}
+      </h1>
+      <h2 style={{ fontSize: '1.5rem', color: '#555' }}>
+        {superheroName}
+      </h2>
+      <div style={{ marginTop: '1rem' }}>
+        <span
+          style={{
+            fontSize: '4rem',
+            display: 'inline-block',
+            transform: 'rotate(10deg)',
+          }}
+        >
+          {favoriteShape === 'Star' ? '⭐' : favoriteShape === 'Heart' ? '❤️' : '🦋'}
+        </span>
+      </div>
+    </div>
+  );
+}
+
+export default FlipbookCover;
+Add FlipbookCover component for Wings of the Year
