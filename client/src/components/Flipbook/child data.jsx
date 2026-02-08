@@ -30,3 +30,4 @@ const childData = {
   },
   finalAffirmation: "You are seen."
 };
+Exclusive Non Exclusive Belong to Alicia C Lacy (c)
