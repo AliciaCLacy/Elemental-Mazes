@@ -62,3 +62,4 @@ import html2pdf from 'html2pdf.js';
 
 const element = document.getElementById('flipbook');
 html2pdf().from(element).save('WingsOfTheYear.pdf');
+Exclusive Non Exclusive Belong to Alicia C Lacy (c)
