@@ -61,3 +61,4 @@ import axios from 'axios';
 
 const { data } = await axios.get('/api/students/sol');
 setChildData(data);
+Exclusive Non Exclusive Belong to Alicia C Lacy (c)
