@@ -37,3 +37,4 @@ function FlipbookCover({ childName, superheroName, favoriteShape, favoriteColor 
 
 export default FlipbookCover;
 Add FlipbookCover component for Wings of the Year
+Exclusive Non Exclusive Belong to Alicia C Lacy (c)
