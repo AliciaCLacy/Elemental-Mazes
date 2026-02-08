@@ -3,8 +3,7 @@
 Elemental Game Sequences – Goddess Myriad Engine
 Authored by: Alicia Camille Lacy (Goddess Myriad)
 Creation Date: August 2025
-Quantum ID: EGS-2025-ALCL
-License: MIT
+Exclusive Non Exclusive Belong to Alicia C Lacy (c)
 ===========================================================
 
 This module generates lineage-authenticated elemental sequences:
