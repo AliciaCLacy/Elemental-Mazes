@@ -22,3 +22,4 @@ function MonthlyPage({ month, badgeName, teacherMessage, emoji, voiceUrl, parent
 }
 
 export default MonthlyPage;
+Exclusive Non Exclusive Belong to Alicia C Lacy (c)
