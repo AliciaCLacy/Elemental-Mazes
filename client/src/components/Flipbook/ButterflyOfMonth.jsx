@@ -25,3 +25,4 @@ function ButterflyOfMonth({ studentName, badgeTitle, quote, sparkle = true, voic
 }
 
 export default ButterflyOfMonth;
+Exclusive Non Exclusive Belong to Alicia C Lacy (c)
