@@ -32,3 +32,4 @@ function FinalPage({ childName }) {
 }
 
 export default FinalPage;
+Exclusive Non Exclusive Belong to Alicia C Lacy (c)
