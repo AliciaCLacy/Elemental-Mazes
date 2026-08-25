@@ -1,6 +1,6 @@
 """
 ===========================================================
-Elemental Game Sequences – Goddess Myriad Engine
+Elemental Mazes Sequences – Goddess Myriad Engine
 Authored by: Alicia Camille Lacy (Goddess Myriad)
 Creation Date: August 2025
 Exclusive Non Exclusive Belong to Alicia C Lacy (c)
